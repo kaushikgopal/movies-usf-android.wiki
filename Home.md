@@ -1,3 +1,5 @@
+_break into separate sections_
+
 # USF ‐ architecture for mobile apps
 
 USF is a **U**nidirectional **S**tate **F**low architecture pattern that is agnostic of platform and can be used for any mobile application.
