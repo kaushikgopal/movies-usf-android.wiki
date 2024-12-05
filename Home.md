@@ -21,20 +21,7 @@ USF is a **U**nidirectional **S**tate **F**low architecture pattern that is agno
 - We want the generated code (if any) to be very similar to something that you would handwrite yourself.
 - Code will strive for legibility first before performance.
 
-# Common FAQ
-
-## how do we do x
-
-## why do we do y
-
-## is this used in production anywhere?
-- point to examples
-- Sample Android app
-- Sample iOS app
-
-# Detailed FAQ
-- if you have questions on how something would work the USF way, raise an issue
-- i'll try to add more questions
+# [FAQ](https://github.com/kaushikgopal/movies-usf-android/wiki/FAQ)
 
 # Timeline of pattern's evolution
 
