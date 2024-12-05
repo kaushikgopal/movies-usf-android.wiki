@@ -1,10 +1,11 @@
-# USF ‐ Unidirectional State Flow Pattern ‐ Architecture for mobile apps
+# USF ‐ architecture for mobile apps
 
-# Overview
+USF is a **U**nidirectional **S**tate **F**low architecture pattern that is agnostic of platform and can be used for any mobile application.
 
-- What is the pattern
+![usf_animation.gif "diagram showing how the USF pattern works"](https://github.com/kaushikgopal/movies-usf-android/blob/master/usf_animation.gif)
+
+
 - Talks/presentations on this
-- Diagram 
 
 # Goals of this pattern
 
@@ -37,9 +38,12 @@
 
 # Timeline of pattern's evolution
 
-- MVI inspiration
-- iOS & Android (conceptual similarity)
-- Shift to Kotlin (& Coroutines)
-- KSP plugin to reduce boilerplate
-- Instacart inspired challenges and specifics of changes
+I first talked about this pattern  I gave another talk at Mobilization IX showing how we can use the same concepts on iOS too and wrote my first iOS app to demonstrate these concepts - You can check that out here.
+
+- 2018: Talked publicly first about USF pattern at [MBLT}Dev 2018](https://kau.sh/ppt/unidirectional-state-flow-patterns-a-refactoring-story/).
+- 2020: Demonstrated conceptual similarity at [Mobilization IX](https://kau.sh/ppt/architecting-android-and-ios-app-features-for-2020/) conf using iOS & Android app.
+- 2021: Google [introduces](https://android-developers.googleblog.com/2021/12/rebuilding-our-guide-to-app-architecture.html) their guide to app architecture.
+- 2023: Migrate to Coroutines #29
+- 2023: Use KSP lightweight compiler plugin to reduce boilerplate
+- 2024: Refinements in pattern from prod use at Instacart
 
