@@ -33,7 +33,7 @@ That being said, you should leverage the `UseCase` pattern to reuse functionalit
 # 2. Why do we Y 
 
 
-## Why do we split the UI `ViewState` & one time side `Effect` ?
+## Why do we split `ViewState` & `Effect` into two streams?
 
 Google came out with [this article](https://medium.com/androiddevelopers/viewmodel-one-off-event-antipatterns-16a1da869b95) stating explicitly that one-off event(s) are anti-patterns. I disagree.
 
