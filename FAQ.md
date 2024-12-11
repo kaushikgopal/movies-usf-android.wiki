@@ -27,7 +27,7 @@ If you add a feature, or make a changes to an existing screen using the USF patt
 
 That being said, you should leverage the `UseCase` pattern to reuse functionality that might otherwise make your `eventToResult` functions long.
 
-# How do i use leverage `UseCase`?
+## How do i leverage `UseCase`s?
 
 
 # 2. Why do we Y 
