@@ -7,7 +7,7 @@ I've broken this FAQ into two sections:
 2. Why do we Y
 3. Misc
 
-# 1. How to do X
+# How to do X
 
 ## How do I subscribe to the `ViewState` & `Effect`s when when?
 
@@ -30,10 +30,9 @@ That being said, you should leverage the `UseCase` pattern to reuse functionalit
 ## How do i leverage `UseCase`s?
 
 
-# 2. Why do we Y 
+# Why do we Y 
 
-
-## Why do we split `ViewState` & `Effect` into two streams?
+## Why do we split `UiState` & `Effect` into two streams?
 
 Google came out with [this article](https://medium.com/androiddevelopers/viewmodel-one-off-event-antipatterns-16a1da869b95) stating explicitly that one-off event(s) are anti-patterns. I disagree.
 
@@ -47,6 +46,18 @@ But that feels like a band-aid to the original problem which is guarantying the 
 This [reddit thread](https://www.reddit.com/r/androiddev/comments/v33l4z/comment/iawexih/) (strong language aside) captures a lot of how I think around this specific subject.
 
 I also have a suite of unit tests covering many of these corner-case scenarios.
+
+The other _advantage_ we get by splitting is that a `Result` object doesn't *need* to forcefully emit a `UiState` or `Effect`. We might selectively need to emit one or both. 
+
+## Why do I need the additional `Result` object?
+
+It feels like an unnecessary intermediate abstraction. Why not try to transform directly into `UiState` & `Effect`s ? 
+
+1. similar to the previous point having a `Result` object allows us to multicast the `Event → Result` stream (bulk of the work) and then selectively emit just a `UiState` or `Effect` (or both). You cannot achieve this without that abstraction <point to talk where i visually show this>
+2. `Event → Result` also allows general reuse through `UseCase`s
+
+
+_Anecdotally, I did try with my iOS team initially who felt it added complexity. Eventually we reverted back to having a `Result` object_.
 
 ## Why don't we use some kind of LCE (loading, content, error) pattern?
 
